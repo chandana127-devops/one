@@ -60,6 +60,110 @@ html[data-theme="dark"] .icon-btn:hover{background:var(--brand);color:#171a20}
 html[data-theme="dark"] .toast{background:#f0f2f4;color:#171a20}
 @media(prefers-reduced-motion:reduce){html[data-theme="dark"] *{transition:none!important}}
 
+
+/* NexusShop 2026 — premium storefront refresh */
+:root{--ink:#17221f;--muted:#718078;--paper:#f6f8f5;--line:#e4ebe5;--brand:#236b55;--brand2:#174b3c;--shadow:0 22px 60px #193b2a12;--max:1280px}
+body{background:var(--paper);letter-spacing:-.01em}
+.announcement{background:#153d32;padding:11px;font-size:10px;letter-spacing:.12em}
+.announcement b{color:#b9e5a5}
+header{background:#f6f8f5eF;border-bottom:1px solid #dce7df}
+.header{height:82px}
+.brand{font-size:24px;letter-spacing:-1.4px}
+.brand i{background:#236b55;border-radius:13px;box-shadow:0 7px 18px #236b5530}
+.brand em{color:#236b55}
+nav{font-size:12px;gap:30px;color:#56665d}
+nav a{position:relative;padding:8px 0}
+nav a:after{content:"";position:absolute;left:0;bottom:0;width:0;height:2px;background:var(--brand);transition:width .2s}
+nav a:hover:after{width:100%}
+.search{background:#fff;border-color:#dfe8e1;height:44px;width:230px}
+.icon-btn{border-color:#dfe8e1;box-shadow:0 3px 10px #183c2a08}
+.hero{padding:28px 0 12px}
+.hero-panel{min-height:560px;border-radius:34px;background:#17382f;box-shadow:0 28px 70px #183d2b20}
+.hero-panel:before{background:linear-gradient(90deg,#102b24f2 0%,#14372dcc 48%,#14372d16 100%),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1800&q=88") center/cover}
+.hero-copy{padding:76px 7%;max-width:690px}
+.eyebrow{color:#c6e7a8;letter-spacing:.2em}
+.hero h1{font-size:clamp(48px,6.5vw,78px);letter-spacing:-4px;line-height:1.01}
+.hero h1 span{color:#c6e7a8}
+.hero p{font-size:15px;max-width:460px;color:#e1e9e3d9}
+.btn{border-radius:13px;padding:14px 22px;font-size:11px;letter-spacing:.01em}
+.primary{background:#c6e7a8;color:#183b2e}
+.primary:hover{background:#d9f1c3}
+.hero-note{margin-top:32px}
+.benefits{padding:23px 0 32px}
+.benefit{padding:14px 18px;border-color:#dce6de}
+.benefit i{width:44px;height:44px;border-radius:15px;background:#e8f1e9;color:#236b55}
+.benefit strong{font-size:12px}
+.benefit small{font-size:10px}
+.section{padding:55px 0}
+.section-head{margin-bottom:27px}
+.kicker{color:#236b55;letter-spacing:.2em}
+.section h2{font-size:clamp(28px,3.2vw,39px);letter-spacing:-1.7px}
+.sub{font-size:12px;color:#78877e}
+.link{color:#236b55}
+.categories{gap:15px}
+.category{border:1px solid #e2eae3;border-radius:20px;padding:23px 12px;box-shadow:0 5px 18px #173c2a05}
+.category:hover{border-color:#9fc8ad;box-shadow:0 16px 34px #173c2a12}
+.category i{width:57px;height:57px;border-radius:19px;background:#eaf3eb;color:#236b55}
+.category strong{font-size:12px}
+.category small{font-size:10px}
+.filter{padding:10px 16px;border-color:#e0e8e1;font-size:11px}
+.filter.active,.filter:hover{background:#1c4f40;border-color:#1c4f40}
+.sort{padding:11px 14px;border-color:#dfe8e1}
+.products{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.product{border:1px solid #e4ebe5;border-radius:22px;box-shadow:0 6px 22px #173c2a08}
+.product:hover{transform:translateY(-7px);box-shadow:0 22px 45px #173c2a16}
+.photo{height:265px;background:#edf2ed}
+.photo img{transition:transform .65s cubic-bezier(.2,.7,.2,1)}
+.tag{top:14px;left:14px;padding:6px 10px;border-radius:8px;font-size:9px;letter-spacing:.05em}
+.tag.sale{background:#236b55}
+.wish{width:37px;height:37px;right:13px;top:13px;box-shadow:0 4px 14px #00000012}
+.wish.on{color:#236b55}
+.info{padding:16px}
+.cat{font-size:9px;color:#829087}
+.name{font-size:13px;margin:7px 0}
+.rating{color:#d59c42}
+.price{font-size:18px;color:#1c4f40}
+.old{font-size:11px}
+.add{border:1px solid #dce8de;border-radius:11px;background:#eff5ef;padding:12px;margin-top:14px;color:#214f3f;font-size:10px;transition:.2s}
+.add:hover{background:#1c4f40;border-color:#1c4f40}
+.editorial{gap:18px}
+.editorial-card{height:340px;border-radius:25px}
+.editorial-card:after{background:linear-gradient(0deg,#102b24d9,transparent 75%)}
+.editorial-copy{left:30px;bottom:28px}
+.editorial-copy small{color:#c6e7a8}
+.editorial-copy h3{font-size:29px}
+.deal{border-radius:28px;background:#e6efe5;min-height:370px}
+.deal-copy{padding:48px 9%}
+.deal-copy h2{font-size:clamp(30px,4vw,47px);letter-spacing:-2px}
+.deal-copy p{font-size:12px;line-height:1.8}
+.deal-photo img{min-height:370px}
+.time{border-radius:12px;min-width:58px;padding:9px}
+.reviews{gap:18px}
+.review{border-radius:20px;padding:25px;border-color:#e4ebe5;box-shadow:0 5px 18px #173c2a06}
+.review blockquote{font-size:12px}
+.newsletter{background:#173d32;border-radius:26px;padding:48px 6%;box-shadow:0 20px 50px #173d321a}
+.newsletter .kicker{color:#c6e7a8}
+.newsletter h2{font-size:30px}
+.newsletter p{font-size:11px;color:#c0d0c5}
+.newsletter input{background:#214c3e;border-color:#456b5d;border-radius:12px;padding:14px 16px}
+footer{padding:55px 0 25px}
+.footer-col a{font-size:11px;margin:11px 0}
+.footer-bottom{font-size:10px}
+.toast{border-radius:14px;padding:15px 19px;font-size:11px}
+@media(max-width:1000px){.products{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:720px){
+ .header{height:68px}.hero{padding-top:16px}.hero-panel{min-height:470px;border-radius:24px}
+ .hero-panel:before{background:linear-gradient(90deg,#102b24ed,#14372d80),url("https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=85") center/cover}
+ .hero-copy{padding:42px 25px}.hero h1{font-size:clamp(43px,12vw,58px);letter-spacing:-2.8px}
+ .benefits{padding:12px 0 20px}.benefit{padding:10px 4px}
+ .section{padding:38px 0}.categories{gap:9px}.category{padding:16px 5px;border-radius:16px}
+ .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.photo{height:clamp(155px,44vw,225px)}
+ .info{padding:11px}.name{font-size:11px}.price{font-size:15px}
+ .editorial-card{height:260px;border-radius:19px}.deal{border-radius:22px}.deal-photo{height:245px}
+ .deal-copy{padding:30px 23px}.newsletter{padding:30px 22px;border-radius:22px}
+}
+@media(prefers-reduced-motion:reduce){.product,.category,.photo img{transition:none!important}}
+
 </style>
 </head>
 <body>
